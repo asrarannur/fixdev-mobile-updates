@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "tag": "mobile-1.0.5",
-  "notes": "FIXDEV Mobile 1.0.5: identitas biru FIXDEV terpadu pada seluruh halaman, splash Android, dan ikon launcher.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.5/fixdev-mobile-1.0.5.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.5/fixdev-mobile-1.0.5.apk.sha256"
+  "version": "1.0.6",
+  "tag": "mobile-1.0.6",
+  "notes": "FIXDEV Mobile 1.0.6: logo sirkuit elektronik terpadu, identitas login dan dashboard, serta ringkasan fitur aplikasi.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.6/fixdev-mobile-1.0.6.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.6/fixdev-mobile-1.0.6.apk.sha256"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "tag": "mobile-1.0.3",
-  "notes": "Pembaruan FIXDEV Mobile 1.0.3: tema premium, peningkatan operasional dan validasi stok, serta penguatan sinkronisasi offline.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.3/fixdev-mobile-1.0.3.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.3/fixdev-mobile-1.0.3.apk.sha256"
+  "version": "1.0.5",
+  "tag": "mobile-1.0.5",
+  "notes": "FIXDEV Mobile 1.0.5: identitas biru FIXDEV terpadu pada seluruh halaman, splash Android, dan ikon launcher.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.5/fixdev-mobile-1.0.5.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.5/fixdev-mobile-1.0.5.apk.sha256"
 }

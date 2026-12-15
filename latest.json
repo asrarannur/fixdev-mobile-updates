@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "tag": "mobile-1.0.6",
-  "notes": "FIXDEV Mobile 1.0.6: logo sirkuit elektronik terpadu, identitas login dan dashboard, serta ringkasan fitur aplikasi.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.6/fixdev-mobile-1.0.6.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.6/fixdev-mobile-1.0.6.apk.sha256"
+  "version": "1.0.7",
+  "tag": "mobile-1.0.7",
+  "notes": "FIXDEV Mobile 1.0.7: penyempurnaan akses ringkasan finansial dashboard berdasarkan peran pengguna.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.7/fixdev-mobile-1.0.7.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.7/fixdev-mobile-1.0.7.apk.sha256"
 }

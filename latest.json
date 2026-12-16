@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "tag": "mobile-1.0.7",
-  "notes": "FIXDEV Mobile 1.0.7: penyempurnaan akses ringkasan finansial dashboard berdasarkan peran pengguna.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.7/fixdev-mobile-1.0.7.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.7/fixdev-mobile-1.0.7.apk.sha256"
+  "version": "1.0.8",
+  "tag": "mobile-1.0.8",
+  "notes": "FIXDEV Mobile 1.0.8: pusat aktivitas, perbaikan riwayat transaksi/refund, serta penyempurnaan absensi, payroll, dan kasbon.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.8/fixdev-mobile-1.0.8.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.0.8/fixdev-mobile-1.0.8.apk.sha256"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "tag": "mobile-1.8.1",
-  "notes": "FIXDEV Mobile 1.8.1: penyempurnaan pendaftaran servis, detail servis dan pengelolaan sparepart; perlindungan sinkronisasi offline berbasis revisi.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.8.1/fixdev-mobile-1.8.1.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.8.1/fixdev-mobile-1.8.1.apk.sha256"
+  "version": "1.9.0",
+  "tag": "mobile-1.9.0",
+  "notes": "FIXDEV Mobile 1.9.0: signing key baru. Uninstall versi lama dulu sebelum install versi ini; update berikutnya normal.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.0/fixdev-mobile-1.9.0.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.0/fixdev-mobile-1.9.0.apk.sha256"
 }

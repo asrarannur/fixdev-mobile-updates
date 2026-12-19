@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "buildNumber": 22,
-  "tag": "mobile-1.9.1",
-  "notes": "FIXDEV Mobile 1.9.1: glassmorphism, scanner QR Servis, login tanpa kode toko dengan fallback sementara. Update dari 1.9.0 normal; dari versi sebelum 1.9.0 uninstall dulu.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.1/fixdev-mobile-1.9.1.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.1/fixdev-mobile-1.9.1.apk.sha256"
+  "version": "1.9.2",
+  "buildNumber": 23,
+  "tag": "mobile-1.9.2",
+  "notes": "FIXDEV Mobile 1.9.2: tampilan glass finance penuh, screenshot bisa, scanner QR Servis melayang, login tanpa kode toko dengan fallback sementara, perbaikan form operasional. Update dari 1.9.0/1.9.1 normal; dari versi sebelum 1.9.0 uninstall dulu.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.2/fixdev-mobile-1.9.2.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.2/fixdev-mobile-1.9.2.apk.sha256"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.9.5",
-  "buildNumber": 26,
-  "tag": "mobile-1.9.5",
-  "notes": "FIXDEV Mobile 1.9.5: perbaikan sesudah 1.9.4 (#491-#510) - pengaturan printer/nota tidak reset sesudah update/login ulang, visual Beranda/modul, kanal FCM sisi aplikasi, isolasi sesi lanjutan. Update dari 1.9.0-1.9.4 normal tanpa uninstall; dari versi sebelum 1.9.0 uninstall dulu.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.5/fixdev-mobile-1.9.5.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.5/fixdev-mobile-1.9.5.apk.sha256"
+  "version": "1.9.6",
+  "buildNumber": 27,
+  "tag": "mobile-1.9.6",
+  "notes": "FIXDEV Mobile 1.9.6: desain admin-OS Lime dark, alur harian, migrasi modul M1-M3 dan M5-M7, perbaikan pengaturan printer/nota tersimpan. Update dari 1.9.0-1.9.5 normal tanpa uninstall; dari versi sebelum 1.9.0 uninstall dulu.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.6/fixdev-mobile-1.9.6.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.6/fixdev-mobile-1.9.6.apk.sha256"
 }

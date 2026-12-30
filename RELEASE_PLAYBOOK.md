@@ -4,15 +4,15 @@ This file is the canonical release checklist. Update it whenever the release pro
 
 ## Current verified release
 - App: FIXDEV Mobile
-- Latest release recorded: 1.9.7 (versionCode 28)
+- Latest release recorded: 1.9.8 (versionCode 29)
 - Android application ID: `id.fixdev.fixyn_mobile`
 - Mobile source repository: `asrarannur/fixyn-mobile`
 - Backend repository: `asrarannur/fixyn-server`
 - Updater repository: `asrarannur/fixdev-mobile-updates`
 - Manifest: `https://asrarannur.github.io/fixdev-mobile-updates/latest.json`
-- Release tag: `mobile-1.9.7`
-- APK asset: `fixdev-mobile-1.9.7.apk`
-- APK SHA-256: `e10de9d0d956426344a4b444e70857389853f24484d31bda661a5057c4f59826`
+- Release tag: `mobile-1.9.8`
+- APK asset: `fixdev-mobile-1.9.8.apk`
+- APK SHA-256: `e799cf4844048b002c52abaff32e1b5500ce032eb3863c26494863161a7ad164`
 - Signing certificate SHA-256: `8677143c9d57303702f7a3990bd243ed7480e6a63e92e03e92ed7f772967dc09`
 
 ## Required release procedure

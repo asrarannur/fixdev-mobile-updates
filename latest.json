@@ -1,8 +1,8 @@
 {
-  "version": "1.9.7",
-  "buildNumber": 28,
-  "tag": "mobile-1.9.7",
-  "notes": "FIXDEV Mobile 1.9.7: perbaikan login pemilik tanpa kode toko, idempotensi/draft Servis-POS dan Inventaris/Supplier, matriks teks besar, scanner QR Servis. Update dari 1.9.0-1.9.6 normal tanpa uninstall; dari versi sebelum 1.9.0 uninstall dulu.",
-  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.7/fixdev-mobile-1.9.7.apk",
-  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.7/fixdev-mobile-1.9.7.apk.sha256"
+  "version": "1.9.8",
+  "buildNumber": 29,
+  "tag": "mobile-1.9.8",
+  "notes": "FIXDEV Mobile 1.9.8: 41 perbaikan sesudah 1.9.7, termasuk kanal FCM ganda, antrean offline pemilik, Servis/Beranda jujur saat refresh gagal, checkout POS ambigu aman. Update dari 1.9.0-1.9.7 normal tanpa uninstall; dari versi sebelum 1.9.0 uninstall dulu.",
+  "apkUrl": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.8/fixdev-mobile-1.9.8.apk",
+  "sha256Url": "https://github.com/asrarannur/fixdev-mobile-updates/releases/download/mobile-1.9.8/fixdev-mobile-1.9.8.apk.sha256"
 }
